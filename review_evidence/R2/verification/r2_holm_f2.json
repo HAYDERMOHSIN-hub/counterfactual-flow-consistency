@@ -1,0 +1,32 @@
+{
+ "cic_RF": {
+  "n_pairs": 1000,
+  "p_unadjusted": 3.043220316389082e-07,
+  "p_holm_F2": 1.825932189833449e-06
+ },
+ "cic_XGB": {
+  "n_pairs": 1000,
+  "p_unadjusted": 0.09203657465579869,
+  "p_holm_F2": 0.2761097239673961
+ },
+ "cic_HGB": {
+  "n_pairs": 1000,
+  "p_unadjusted": 0.6513273819655978,
+  "p_holm_F2": 1.0
+ },
+ "unsw_RF": {
+  "n_pairs": 1000,
+  "p_unadjusted": 0.015266746965358796,
+  "p_holm_F2": 0.06106698786143518
+ },
+ "unsw_XGB": {
+  "n_pairs": 1000,
+  "p_unadjusted": 0.699042797796331,
+  "p_holm_F2": 1.0
+ },
+ "unsw_HGB": {
+  "n_pairs": 1000,
+  "p_unadjusted": 0.0011289675176179067,
+  "p_holm_F2": 0.0056448375880895334
+ }
+}

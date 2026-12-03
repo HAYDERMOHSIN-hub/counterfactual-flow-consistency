@@ -1,0 +1,21 @@
+{
+ "executed": "2026-12-03",
+ "label": "R2-revision verification (synthetic loop-accounting test)",
+ "expected_candidates_per_instance": 1260,
+ "N_instances": 50,
+ "arms": {
+  "A_typed": {
+   "queries_field": 1260,
+   "predict_proba_calls": 41,
+   "rows_scored": 63000,
+   "rows_per_instance": 1260.0
+  },
+  "B": {
+   "queries_field": 1260,
+   "predict_proba_calls": 41,
+   "rows_scored": 63000,
+   "rows_per_instance": 1260.0
+  }
+ },
+ "equal_budget": true
+}

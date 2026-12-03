@@ -1,0 +1,41 @@
+{
+ "cell": "unsw_HGB",
+ "arms": "A_typed (confirmatory) vs B (corrected)",
+ "metric": "M4 percentile distance d_pct",
+ "sign_convention": "Delta = d_pct(B) - d_pct(A_typed); negative => B closer",
+ "pairing": {
+  "key": "test_idx",
+  "rows_in_same_order": true,
+  "n_cases": 1000,
+  "unique_keys": true,
+  "cls_and_x0_identical_per_key": true,
+  "excluded_A_not_converted_or_not_returned": 0,
+  "excluded_B_not_converted_or_not_returned": 0,
+  "n_pairs_analysed": 1000
+ },
+ "n_B_closer": 207,
+ "n_B_farther": 244,
+ "n_equal": 549,
+ "n_nonzero_pairs": 451,
+ "marginal_median_A_typed": 0.01296,
+ "marginal_median_B": 0.01296,
+ "difference_of_marginal_medians_B_minus_A": 0.0,
+ "median_of_paired_differences": 0.0,
+ "median_of_paired_differences_CI95": [
+  0.0,
+  0.0
+ ],
+ "rank_biserial_B_minus_A": 0.177,
+ "rank_biserial_CI95_paired_bootstrap": [
+  0.071,
+  0.278
+ ],
+ "wilcoxon_p_two_sided_UNADJUSTED": 0.0011289675176179067,
+ "bootstrap": {
+  "n_boot": 10000,
+  "seed": 20261203,
+  "method": "paired percentile bootstrap over case-pairs"
+ },
+ "reverified_on": "2026-12-03",
+ "note": "Re-analysis of saved arrays during the R2 revision; the date is the re-verification date, not the date of the original runs. Holm-adjusted p is computed across the six cells (family F2), see r2_holm_f2.py / manuscript Table 4."
+}

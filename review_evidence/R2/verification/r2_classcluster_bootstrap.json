@@ -1,0 +1,132 @@
+{
+ "cic_RF": {
+  "M2": 0.38,
+  "n_classes": 11,
+  "class_sizes": {
+   "Bot": 91,
+   "DDoS": 91,
+   "DoS GoldenEye": 91,
+   "DoS Hulk": 91,
+   "DoS Slowhttptest": 91,
+   "DoS slowloris": 91,
+   "FTP-Patator": 91,
+   "PortScan": 91,
+   "SSH-Patator": 91,
+   "Web Attack - Brute Force": 91,
+   "Web Attack - XSS": 90
+  },
+  "class_cluster_ci": [
+   0.266,
+   0.49
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "cic_XGB": {
+  "M2": 0.093,
+  "n_classes": 11,
+  "class_sizes": {
+   "Bot": 91,
+   "DDoS": 91,
+   "DoS GoldenEye": 91,
+   "DoS Hulk": 91,
+   "DoS Slowhttptest": 91,
+   "DoS slowloris": 91,
+   "FTP-Patator": 91,
+   "PortScan": 91,
+   "SSH-Patator": 91,
+   "Web Attack - Brute Force": 91,
+   "Web Attack - XSS": 90
+  },
+  "class_cluster_ci": [
+   0.049,
+   0.149
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "cic_HGB": {
+  "M2": 0.147,
+  "n_classes": 11,
+  "class_sizes": {
+   "Bot": 91,
+   "DDoS": 91,
+   "DoS GoldenEye": 91,
+   "DoS Hulk": 91,
+   "DoS Slowhttptest": 91,
+   "DoS slowloris": 91,
+   "FTP-Patator": 91,
+   "PortScan": 91,
+   "SSH-Patator": 91,
+   "Web Attack - Brute Force": 91,
+   "Web Attack - XSS": 90
+  },
+  "class_cluster_ci": [
+   0.08,
+   0.223
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "unsw_RF": {
+  "M2": 0.158,
+  "n_classes": 8,
+  "class_sizes": {
+   "Analysis": 125,
+   "Backdoor": 125,
+   "DoS": 125,
+   "Exploits": 125,
+   "Fuzzers": 125,
+   "Generic": 125,
+   "Reconnaissance": 125,
+   "Shellcode": 125
+  },
+  "class_cluster_ci": [
+   0.117,
+   0.199
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "unsw_XGB": {
+  "M2": 0.015,
+  "n_classes": 8,
+  "class_sizes": {
+   "Analysis": 125,
+   "Backdoor": 125,
+   "DoS": 125,
+   "Exploits": 125,
+   "Fuzzers": 125,
+   "Generic": 125,
+   "Reconnaissance": 125,
+   "Shellcode": 125
+  },
+  "class_cluster_ci": [
+   0.008,
+   0.022
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "unsw_HGB": {
+  "M2": 0.135,
+  "n_classes": 8,
+  "class_sizes": {
+   "Analysis": 125,
+   "Backdoor": 125,
+   "DoS": 125,
+   "Exploits": 125,
+   "Fuzzers": 125,
+   "Generic": 125,
+   "Reconnaissance": 125,
+   "Shellcode": 125
+  },
+  "class_cluster_ci": [
+   0.071,
+   0.234
+  ],
+  "n_boot": 2000,
+  "seed": 20261102
+ },
+ "_label": "R2-revision verification, executed 2026-12-03"
+}
